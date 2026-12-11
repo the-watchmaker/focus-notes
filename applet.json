@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 2,
+  "id": "@local/focus-notes",
+  "version": "0.1.0",
+  "kind": "widget",
+  "name": "Focus Notes",
+  "author": "local",
+  "description": "A check widget: shows the project, workspace, Applet and Resource you have open.",
+  "icon": "StickyNote",
+  "color": "#f59e0b",
+  "category": "Developer",
+  "resourceTypes": [],
+  "scopes": ["focus:read"],
+  "categories": [],
+  "methods": [],
+  "events": { "publishes": [], "subscribes": [] },
+  "tools": [],
+  "widgetPanels": [
+    { "id": "focus-notes", "label": "Focus Notes", "iconName": "StickyNote", "global": true, "order": 60 }
+  ]
+}

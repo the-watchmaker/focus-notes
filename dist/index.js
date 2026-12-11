@@ -17,6 +17,9 @@ export function mount(container, ctx) {
     if (error) {
       const p = document.createElement("p");
       p.className = "focus-notes-panel__error";
+      p.setAttribute("data-rp-id", "error");
+      p.setAttribute("data-rp-type", "local.focus-notes.meta");
+      p.setAttribute("data-rp-label", "error=" + error);
       p.textContent = error;
       root.appendChild(p);
     }

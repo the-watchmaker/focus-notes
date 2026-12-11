@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "appletId": "@the-watchmaker/focus-notes",
+  "packageId": "the-watchmaker.focus-notes",
+  "current": "0.1.2",
+  "versions": {
+    "0.1.2": {
+      "file": "0.1.2/the-watchmaker.focus-notes-0.1.2.rpbundle.zip",
+      "sha256": "b3f289c19cbf1241f5e7672207fb1c2dc4174f81bc52b9e9867233ef50f992cf",
+      "size": 4158,
+      "minHostVersion": "1.0.0-rc.18",
+      "signed": true
+    }
+  }
+}

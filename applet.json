@@ -1,10 +1,10 @@
 {
   "schemaVersion": 2,
-  "id": "@local/focus-notes",
-  "version": "0.1.0",
+  "id": "@the-watchmaker/focus-notes",
+  "version": "0.1.2",
   "kind": "widget",
   "name": "Focus Notes",
-  "author": "local",
+  "author": "the-watchmaker",
   "description": "A check widget: shows the project, workspace, Applet and Resource you have open.",
   "icon": "StickyNote",
   "color": "#f59e0b",
@@ -33,5 +33,9 @@
     "entry": "dist/index.js",
     "mount": "mount",
     "iframe": true
+  },
+  "package": {
+    "sdkVersion": "^0.1.0",
+    "minHostVersion": "1.0.0-rc.18"
   }
 }

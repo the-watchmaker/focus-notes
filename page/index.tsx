@@ -2,7 +2,7 @@
 import { useEffect, useState } from "react";
 import { defineApplet, defineViews, type AppletCtx } from "@rightplace/applet-sdk/v2";
 
-const APPLET_ID = "@local/focus-notes";
+const APPLET_ID = "@the-watchmaker/focus-notes";
 type Snap = Record<string, string | null>;
 
 function Panel({ ctx }: { ctx: AppletCtx }) {
